@@ -115,16 +115,16 @@ const dataSoal = [
     "jawaban": "C",
     "rationale": "Indeks matriks R berbentuk x[baris,kolom]; x[,2] memilih seluruh baris pada kolom kedua."
   },
-  {
-    "id": 12,
-    "soal": "Maksud dari perintah seq(1:10,2) adalah untuk....",
-    "opsi_a": "mengurutkan data yang sudah ada dari nilai 1 hingga 10 dengan selisih 2",
-    "opsi_b": "mengurutkan data yang sudah ada dari 10 hingga 1 dengan selisih 2",
-    "opsi_c": "membangkitkan data yang bernilai ganjil dari 1 hingga 10",
-    "opsi_d": "membangkitkan data yang bernilai genap dari 1 hingga 10",
-    "jawaban": "-",
-    "rationale": "Tidak ada opsi yang menuliskan sintaks seq() secara tepat untuk rentang dengan langkah 2."
-  },
+ {
+  id: 12,
+  soal: "Maksud dari perintah seq(1:10, 2) adalah untuk....",
+  opsi_a: "mengurutkan data yang sudah ada dari nilai 1 hingga 10 dengan selisih 2",
+  opsi_b: "mengurutkan data yang sudah ada dari 10 hingga 1 dengan selisih 2",
+  opsi_c: "membangkitkan data yang bernilai ganjil dari 1 hingga 10",
+  opsi_d: "membangkitkan data yang bernilai genap dari 1 hingga 10",
+  jawaban: "C",
+  rationale: "Maksud soal adalah membangkitkan bilangan ganjil dari 1 hingga 10 dengan selisih 2. Dalam R, perintah yang tepat adalah seq(1, 10, by = 2), yang menghasilkan 1, 3, 5, 7, dan 9. Penulisan seq(1:10, 2) pada soal tidak tepat untuk menentukan selisih 2."
+},
   {
     "id": 13,
     "soal": "Jika diberikan data x=c(4, 6, 7, 8, 6), maka jika dilakukan perintah (prod) akan menghasilkan nilai....",
