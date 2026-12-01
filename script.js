@@ -506,15 +506,15 @@ const dataSoal = [
     "rationale": "ls.str(pat=\"^A\") mencocokkan nama objek yang diawali huruf A."
   },
   {
-    "id": 51,
-    "soal": "Untuk melihat nama objek yang di dalam namanya terdapat huruf i, digunakan perintah ....",
-    "opsi_a": "Is(tap=\"i\")",
-    "opsi_b": "sl(tap=\"i\")",
-    "opsi_c": "Is(pat=\"i\")",
-    "opsi_d": "sl(pat=\"i\")",
-    "jawaban": "-",
-    "rationale": "Pilihan pada sumber tampak salah ketik (Is/sl); fungsi yang benar adalah ls(pat=\"i\"), sehingga tidak ada opsi yang tertulis tepat."
-  },
+  id: 51,
+  soal: "Untuk melihat nama objek yang di dalam namanya terdapat huruf i, digunakan perintah ....",
+  opsi_a: "Is(tap=\"i\")",
+  opsi_b: "sl(tap=\"i\")",
+  opsi_c: "Is(pat=\"i\")",
+  opsi_d: "sl(pat=\"i\")",
+  jawaban: "C",
+  rationale: "Pilihan C merupakan pilihan yang paling mendekati maksud soal, tetapi terdapat salah ketik. Perintah R yang benar adalah ls(pat=\"i\"), dengan huruf l kecil, bukan I besar."
+},
   {
     "id": 52,
     "soal": "Perintah untuk membuat objek yang bernama x yang berisi runtutan nilai dari 1 hingga 20 adalah....",
