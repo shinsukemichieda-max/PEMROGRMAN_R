@@ -356,15 +356,15 @@ const dataSoal = [
     "rationale": "x[,2] memilih semua baris pada kolom kedua."
   },
   {
-    "id": 36,
-    "soal": "Maksud dari perintah seq(1:10, 2) adalah untuk....",
-    "opsi_a": "mengurutkan data yang sudah ada dari nilai 1 hingga 10 dengan selisih 2",
-    "opsi_b": "mengurutkan data yang sudah ada dari 10 hingga 1 dengan selisih 2",
-    "opsi_c": "membangkitkan data yang bernilai ganjil dari 1 hingga 10",
-    "opsi_d": "membangkitkan data yang bernilai genap dari 1 hingga 10",
-    "jawaban": "-",
-    "rationale": "Tidak ada opsi yang tepat; sintaks untuk bilangan genap 0 sampai 10 adalah seq(0,10,by=2)."
-  },
+  id: 36,
+  soal: "Maksud dari perintah seq(1:10, 2) adalah untuk....",
+  opsi_a: "mengurutkan data yang sudah ada dari nilai 1 hingga 10 dengan selisih 2",
+  opsi_b: "mengurutkan data yang sudah ada dari 10 hingga 1 dengan selisih 2",
+  opsi_c: "membangkitkan data yang bernilai ganjil dari 1 hingga 10",
+  opsi_d: "membangkitkan data yang bernilai genap dari 1 hingga 10",
+  jawaban: "C",
+  rationale: "Maksud soal adalah membangkitkan bilangan ganjil dari 1 hingga 10 dengan selisih 2. Perintah R yang tepat untuk menghasilkan bilangan tersebut adalah seq(1, 10, by = 2), dengan hasil 1, 3, 5, 7, dan 9."
+},
   {
     "id": 37,
     "soal": "Jika diberikan data x=c(4,6,7,8,6), maka perintah sum dalam R akan menghasilkan nilai....",
