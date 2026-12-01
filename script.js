@@ -606,15 +606,15 @@ const dataSoal = [
     "rationale": "x[,1:3] memilih semua baris pada kolom 1 sampai 3."
   },
   {
-    "id": 61,
-    "soal": "Jika ingin mempunyai deretan bilangan genap dari 0 sampai 10, maka perintahnya adalah ....",
-    "opsi_a": "seq(1:10,1)",
-    "opsi_b": "seq(0:10,1)",
-    "opsi_c": "seq(1:10,2)",
-    "opsi_d": "seq(0:10,2)",
-    "jawaban": "-",
-    "rationale": "Tidak ada opsi yang menuliskan sintaks tepat; gunakan seq(0,10,by=2)."
-  },
+  id: 61,
+  soal: "Jika ingin mempunyai deretan bilangan genap dari 0 sampai 10, maka perintahnya adalah ....",
+  opsi_a: "seq(1:10,1)",
+  opsi_b: "seq(0:10,1)",
+  opsi_c: "seq(1:10,2)",
+  opsi_d: "seq(0:10,2)",
+  jawaban: "D",
+  rationale: "Pilihan D paling mendekati maksud soal. Untuk menghasilkan deretan bilangan genap dari 0 sampai 10 dengan selisih 2, sintaks R yang tepat adalah seq(0, 10, by = 2), yang menghasilkan 0, 2, 4, 6, 8, dan 10."
+},
   {
     "id": 62,
     "soal": "Jika diberikan data x=c(4,6,7,8,6), maka jika dilakukan perintah (prod) akan menghasilkan nilai....",
